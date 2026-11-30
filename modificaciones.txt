@@ -6,3 +6,4 @@ Creación y organización proyecto base - Commit 1
 mapa base OSM - Commit 2
 >>>>>>> 4127145c25194868d477c8120b17eb1e39f4b5a1
 Intro, resumen y palabras clave - Commit1
+Intro, resumen y palabras clave - Commit2
